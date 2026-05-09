@@ -1,0 +1,29 @@
+{
+  "name": "threets-demo",
+  "version": "1.0.0",
+  "description": "A simple Three.js TypeScript demo project",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/dat.gui": "^0.7.13",
+    "stats.js": "^0.17.0",
+    "three": "^0.161.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.161.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "three.js",
+    "typescript",
+    "webgl",
+    "3d"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
